@@ -11,6 +11,7 @@ permalink: /publications
 
 ## Economics and Modeling
 
+* [The AI Layoff Trap](https://arxiv.org/abs/2603.20617)
 * [Blockchain Governance: An Empirical Analysis of User Engagement on DAOs](https://arxiv.org/abs/2407.10945) ([code](https://github.com/bhemen/dao-governance))
 * [NFT Wash Trading: Direct vs. Indirect Estimation](https://arxiv.org/abs/2311.18717)
 * [Balancing Power in Decentralized Governance: Quadratic Voting under Imperfect Information](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4416748)
