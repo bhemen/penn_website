@@ -9,11 +9,12 @@ If you haven't already, you should read the [Bitcoin whitepaper](https://bitcoin
 If you're interested in analyzing on-chain data the [Ethereum Docs](https://ethereum.org/en/developers/docs/) are a good place to start to get a feeling for how data is actually stored on the (Ethereum) blockchain.
 The [ERC-20 token standard](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) for fungible tokens, and the [ERC-721 token standard](https://ethereum.org/en/developers/docs/standards/tokens/erc-721/) 
 for non-fungible tokens have become key parts of the blockchain ecosystem, and so it's important to get a good handle on how they function.
+If you're ready to start exploring on-chain data, I've written a bunch of [scripts to help scrape data](https://github.com/bhemen/ethereum-scraping) from Ethereum contracts.
 
 # Podcasts
 
 The [Zero Knowledge podcast](https://www.zeroknowledge.fm) is by far the best podcast for learning about the technical underpinnings of the blockchain technology.  Although it focuses on applications related to Zero Knowledge, it covers a broad range of topics outside of Zero Knowledge as well. 
-[Epicenter](https://epicenter.tv/) is also quite good.
+[Epicenter](https://epicenter.tv/) is also quite good.  If you're interested in Bitcoin, The [Bitcoin Explained](https://podcasts.apple.com/us/podcast/bitcoin-explained-the-technical-side-of-bitcoin/id1532957243) podcast is excellent.
 
 Lane Rettig's interviews on [What Bitcoin Did](https://www.whatbitcoindid.com) provide a very clear explanation of what makes Bitcoin special (in contrast to the many newer, faster layer 1s) 
 * [The Failure of Ethereum Governance](https://www.whatbitcoindid.com/podcast/the-failure-of-ethereum-governance)
@@ -21,6 +22,7 @@ Lane Rettig's interviews on [What Bitcoin Did](https://www.whatbitcoindid.com) p
 
 # Online Blockchain Courses
 
+* [Tim Roughgarden's Foundations of Blockchains](https://www.youtube.com/playlist?list=PLEGCF-WLh2RLOHv_xUGLqRts_9JxrckiA)
 * [Blockchain at Berkeley](https://www.youtube.com/c/BlockchainatBerkeley/videos) is a student club that puts out excellent content
   * Blockchain at Berkeley (Fundamentals)
     * [Lecture 1: Bitcoin protocols and consensus](https://www.youtube.com/watch?v=AUFOr9qWnhs)
