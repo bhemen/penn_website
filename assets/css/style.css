@@ -88,14 +88,6 @@ div.leftbox {
 	margin: left;
 }
 
-#stablecoin_table table {
-	border-collapse: collapse;
-}
-
-#stablecoin_table tr td th {
-	border: 1px solid black;
-}
-
 img#rightpic {
 	float: right;
 	margin-right: 5px;

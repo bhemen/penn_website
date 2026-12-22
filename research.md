@@ -43,6 +43,6 @@ Voting mechanisms are being used in a variety of ways in the blockchain space
 1. Managing pooled investments in different spaces like [music](https://www.beetsdao.com/), [art](https://pleasr.org/#) and [many others](https://decrypt.co/88894/11-most-interesting-daos-of-2021)
 How should we structure the voting mechanisms to effectively tap into the wisdom of the crowd?
 
-If you're interested in learning more about the technical underpinnings of blockchains, I teach the Blockchain course in Penn's MCIT program ([MCIT 582](mcit582.html)).
-For those who aren't eligible to take MCIT 582, I've put together a set of free [blockchain resources](blockchain_resources.html)
+If you're interested in learning more about the technical underpinnings of blockchains, I teach the Blockchain course in Penn's MCIT program ([EAS 5830](eas5830.html)).
+For those who aren't eligible to take EAS 5830, I've put together a set of free [blockchain resources](blockchain_resources.html)
 

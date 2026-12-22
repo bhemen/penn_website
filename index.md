@@ -7,9 +7,8 @@ imagewidth: 300
 imagealt: CASL
 imagetitle: CASL
 author: Brett Hemenway Falk
-email: fbrett &lt; at &gt; cis.upenn.edu
-office: 162 Levine
-phone: 215-746-1738
+email: fbrett &lt; at &gt; engineering.upenn.edu
+office: 608C AGH
 ---
 
 In the Crypto and Society Lab (CASL) we use tools from math and computer science to address large-scale societal goals.  Two goals that are at the forefront of our current work are 1) privacy and security in digital environments, 2) facilitating transparency and trust.

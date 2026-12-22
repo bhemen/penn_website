@@ -12,7 +12,7 @@ imagetitle: brett
 
 Dr. Falk is a research professor in the department computer and information sciences at the University of Pennsylvania.  
 He is the director of the Crypto and Society Lab, which focuses on 1) privacy and security in digital environments, 2) facilitating transparency and trust.  
-He has published extensively in the field of cryptography, coding theory and network analysis.  Dr. Falk also teaches a highly popular [course on Blockchain technology](mcit582.html) 
+He has published extensively in the field of cryptography, coding theory and network analysis.  Dr. Falk also teaches a highly popular [course on Blockchain technology](eas5830.html) 
 for Penn's Master's in Computing and Information Technology program.  
 He received his Sc.B. in mathematics from Brown University, and his Ph.D. in mathematics from UCLA.
 
@@ -57,7 +57,7 @@ He received his Sc.B. in mathematics from Brown University, and his Ph.D. in mat
 	* Sorting routines for encrypted data using the [HELib Fully-Homomorphic Encryption Library](https://github.com/shaih/HElib)
 
 * Raja Atluri (EAS 499 Thesis)
-   * [a Survey into the Bitcoin Scaling Dilemma](theses/raja_atluri.pdf">A Survey into the Bitcoin Scaling Dilemma)
+   * [A Survey into the Bitcoin Scaling Dilemma](assets/theses/raja_atluri.pdf)
 
 * Daniel Trinh (EAS 499 Thesis)
 	* [Cryptoathletes](https://github.com/dantrinh/cryptoathletes)
