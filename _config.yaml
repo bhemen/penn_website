@@ -3,3 +3,7 @@
 url: https://www.cis.upenn.edu
 baseurl: ~fbrett
 
+
+# Keep the deploy script out of the published site
+exclude:
+  - deploy.sh
